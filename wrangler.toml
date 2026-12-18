@@ -1,8 +1,12 @@
+
 name = "emergency-exam"
 compatibility_date = "2026-12-16"
-pages_build_output_dir = "./public"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "emergency-exam-db"
-database_id = "请替换为你的D1数据库ID"
+database_id = "e3d98f9f-f841-4e3e-b153-9a7a23739ae7"
